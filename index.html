@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game Klik</title>
+    <style>
+        body { text-align: center; font-family: Arial; margin-top: 50px; }
+        #klik { padding: 20px 40px; font-size: 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Skor: <span id="skor">0</span></h1>
+    <button id="klik">Klik Saya!</button>
+
+    <script>
+        let skor = 0;
+        document.getElementById('klik').onclick = function() {
+            skor++;
+            document.getElementById('skor').innerHTML = skor;
+        };
+    </script>
+</body>
+</html>
